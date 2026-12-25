@@ -1,0 +1,1483 @@
+{
+ "kit": {
+  "theme": "mono",
+  "accent": "ffffb347"
+ },
+ "qlinkGroups": "rows",
+ "style": {
+  "background": "ff0d0b0a",
+  "text": "fff6efe2",
+  "muted": "ffd9cdb8"
+ },
+ "pages": [
+  {
+   "name": "MAIN",
+   "background": "bg_main.png",
+   "controls": [
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    {
+     "param": "Input On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Pitch On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Dist On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Delay On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Mod On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Amp On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Cab On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Dyn On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Reverb On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Master On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Volume",
+     "widget": "knob"
+    }
+   ],
+   "art": [
+    {
+     "image": "icon_input.png",
+     "x": 137,
+     "y": 197,
+     "w": 104,
+     "h": 104,
+     "param": "Input On",
+     "frames": 2
+    },
+    {
+     "image": "icon_pitch.png",
+     "x": 457,
+     "y": 197,
+     "w": 104,
+     "h": 104,
+     "param": "Pitch On",
+     "frames": 2
+    },
+    {
+     "image": "icon_dist.png",
+     "x": 777,
+     "y": 197,
+     "w": 104,
+     "h": 104,
+     "param": "Dist On",
+     "frames": 2
+    },
+    {
+     "image": "icon_delay.png",
+     "x": 1097,
+     "y": 197,
+     "w": 104,
+     "h": 104,
+     "param": "Delay On",
+     "frames": 2
+    },
+    {
+     "image": "icon_mod.png",
+     "x": 137,
+     "y": 347,
+     "w": 104,
+     "h": 104,
+     "param": "Mod On",
+     "frames": 2
+    },
+    {
+     "image": "icon_amp.png",
+     "x": 457,
+     "y": 347,
+     "w": 104,
+     "h": 104,
+     "param": "Amp On",
+     "frames": 2
+    },
+    {
+     "image": "icon_cab.png",
+     "x": 777,
+     "y": 347,
+     "w": 104,
+     "h": 104,
+     "param": "Cab On",
+     "frames": 2
+    },
+    {
+     "image": "icon_dyn.png",
+     "x": 1097,
+     "y": 347,
+     "w": 104,
+     "h": 104,
+     "param": "Dyn On",
+     "frames": 2
+    },
+    {
+     "image": "icon_reverb.png",
+     "x": 137,
+     "y": 498,
+     "w": 104,
+     "h": 104,
+     "param": "Reverb On",
+     "frames": 2
+    },
+    {
+     "image": "icon_master.png",
+     "x": 457,
+     "y": 498,
+     "w": 104,
+     "h": 104,
+     "param": "Master On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "glow",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "INPUT",
+   "background": "bg_input.png",
+   "controls": [
+    {
+     "param": "Preamp",
+     "widget": "knob"
+    },
+    {
+     "param": "Mic",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "In Gain",
+     "widget": "knob"
+    },
+    {
+     "param": "Warmth",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Low Cut",
+     "widget": "knob"
+    },
+    {
+     "param": "Air",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Input On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "NAM HQ",
+     "widget": "switch"
+    },
+    "empty",
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_input_0.png",
+     "x": 784,
+     "y": 0,
+     "w": 352,
+     "h": 35,
+     "param": "Input On",
+     "frames": 2
+    },
+    {
+     "image": "glow_input_1.png",
+     "x": 782,
+     "y": 35,
+     "w": 356,
+     "h": 127,
+     "param": "Input On",
+     "frames": 2
+    },
+    {
+     "image": "glow_input_2.png",
+     "x": 782,
+     "y": 162,
+     "w": 356,
+     "h": 24,
+     "param": "Input On",
+     "frames": 2
+    },
+    {
+     "image": "glow_input_3.png",
+     "x": 782,
+     "y": 186,
+     "w": 356,
+     "h": 127,
+     "param": "Input On",
+     "frames": 2
+    },
+    {
+     "image": "glow_input_4.png",
+     "x": 782,
+     "y": 313,
+     "w": 356,
+     "h": 23,
+     "param": "Input On",
+     "frames": 2
+    },
+    {
+     "image": "glow_input_5.png",
+     "x": 782,
+     "y": 336,
+     "w": 356,
+     "h": 127,
+     "param": "Input On",
+     "frames": 2
+    },
+    {
+     "image": "glow_input_6.png",
+     "x": 782,
+     "y": 463,
+     "w": 356,
+     "h": 24,
+     "param": "Input On",
+     "frames": 2
+    },
+    {
+     "image": "glow_input_7.png",
+     "x": 782,
+     "y": 487,
+     "w": 356,
+     "h": 127,
+     "param": "Input On",
+     "frames": 2
+    },
+    {
+     "image": "glow_input_8.png",
+     "x": 796,
+     "y": 614,
+     "w": 328,
+     "h": 14,
+     "param": "Input On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "glow",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "PITCH",
+   "background": "bg_pitch.png",
+   "controls": [
+    {
+     "param": "Pitch Mode",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Semis",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Fine",
+     "widget": "knob"
+    },
+    {
+     "param": "Key",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Scale",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Speed",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Pitch On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Pitch Mix",
+     "widget": "knob"
+    },
+    "empty",
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_pitch_0.png",
+     "x": 775,
+     "y": 0,
+     "w": 370,
+     "h": 35,
+     "param": "Pitch On",
+     "frames": 2
+    },
+    {
+     "image": "glow_pitch_1.png",
+     "x": 767,
+     "y": 35,
+     "w": 386,
+     "h": 127,
+     "param": "Pitch On",
+     "frames": 2
+    },
+    {
+     "image": "glow_pitch_2.png",
+     "x": 767,
+     "y": 162,
+     "w": 386,
+     "h": 24,
+     "param": "Pitch On",
+     "frames": 2
+    },
+    {
+     "image": "glow_pitch_3.png",
+     "x": 767,
+     "y": 186,
+     "w": 386,
+     "h": 127,
+     "param": "Pitch On",
+     "frames": 2
+    },
+    {
+     "image": "glow_pitch_4.png",
+     "x": 767,
+     "y": 313,
+     "w": 386,
+     "h": 23,
+     "param": "Pitch On",
+     "frames": 2
+    },
+    {
+     "image": "glow_pitch_5.png",
+     "x": 767,
+     "y": 336,
+     "w": 386,
+     "h": 127,
+     "param": "Pitch On",
+     "frames": 2
+    },
+    {
+     "image": "glow_pitch_6.png",
+     "x": 767,
+     "y": 463,
+     "w": 386,
+     "h": 24,
+     "param": "Pitch On",
+     "frames": 2
+    },
+    {
+     "image": "glow_pitch_7.png",
+     "x": 767,
+     "y": 487,
+     "w": 386,
+     "h": 127,
+     "param": "Pitch On",
+     "frames": 2
+    },
+    {
+     "image": "glow_pitch_8.png",
+     "x": 796,
+     "y": 614,
+     "w": 328,
+     "h": 14,
+     "param": "Pitch On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "glow",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "DIST",
+   "background": "bg_dist.png",
+   "controls": [
+    {
+     "param": "Dist Model",
+     "widget": "knob"
+    },
+    {
+     "param": "Drive",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Dist Tone",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Dist Level",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Character",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Dist Mix",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Dist On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    "empty",
+    "empty",
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_dist_0.png",
+     "x": 775,
+     "y": 0,
+     "w": 370,
+     "h": 35,
+     "param": "Dist On",
+     "frames": 2
+    },
+    {
+     "image": "glow_dist_1.png",
+     "x": 767,
+     "y": 35,
+     "w": 386,
+     "h": 127,
+     "param": "Dist On",
+     "frames": 2
+    },
+    {
+     "image": "glow_dist_2.png",
+     "x": 767,
+     "y": 162,
+     "w": 386,
+     "h": 24,
+     "param": "Dist On",
+     "frames": 2
+    },
+    {
+     "image": "glow_dist_3.png",
+     "x": 767,
+     "y": 186,
+     "w": 386,
+     "h": 127,
+     "param": "Dist On",
+     "frames": 2
+    },
+    {
+     "image": "glow_dist_4.png",
+     "x": 767,
+     "y": 313,
+     "w": 386,
+     "h": 23,
+     "param": "Dist On",
+     "frames": 2
+    },
+    {
+     "image": "glow_dist_5.png",
+     "x": 767,
+     "y": 336,
+     "w": 386,
+     "h": 127,
+     "param": "Dist On",
+     "frames": 2
+    },
+    {
+     "image": "glow_dist_6.png",
+     "x": 767,
+     "y": 463,
+     "w": 386,
+     "h": 24,
+     "param": "Dist On",
+     "frames": 2
+    },
+    {
+     "image": "glow_dist_7.png",
+     "x": 767,
+     "y": 487,
+     "w": 386,
+     "h": 127,
+     "param": "Dist On",
+     "frames": 2
+    },
+    {
+     "image": "glow_dist_8.png",
+     "x": 796,
+     "y": 614,
+     "w": 328,
+     "h": 14,
+     "param": "Dist On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "glow",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "DELAY",
+   "background": "bg_delay.png",
+   "controls": [
+    {
+     "param": "Dly Model",
+     "widget": "knob"
+    },
+    {
+     "param": "Dly Div",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Dly Time",
+     "widget": "knob"
+    },
+    {
+     "param": "Feedback",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Dly Tone",
+     "widget": "knob"
+    },
+    {
+     "param": "Wobble",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Delay On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Dly Mix",
+     "widget": "knob"
+    },
+    "empty",
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_delay_0.png",
+     "x": 775,
+     "y": 0,
+     "w": 370,
+     "h": 35,
+     "param": "Delay On",
+     "frames": 2
+    },
+    {
+     "image": "glow_delay_1.png",
+     "x": 767,
+     "y": 35,
+     "w": 386,
+     "h": 127,
+     "param": "Delay On",
+     "frames": 2
+    },
+    {
+     "image": "glow_delay_2.png",
+     "x": 767,
+     "y": 162,
+     "w": 386,
+     "h": 24,
+     "param": "Delay On",
+     "frames": 2
+    },
+    {
+     "image": "glow_delay_3.png",
+     "x": 767,
+     "y": 186,
+     "w": 386,
+     "h": 127,
+     "param": "Delay On",
+     "frames": 2
+    },
+    {
+     "image": "glow_delay_4.png",
+     "x": 767,
+     "y": 313,
+     "w": 386,
+     "h": 23,
+     "param": "Delay On",
+     "frames": 2
+    },
+    {
+     "image": "glow_delay_5.png",
+     "x": 767,
+     "y": 336,
+     "w": 386,
+     "h": 127,
+     "param": "Delay On",
+     "frames": 2
+    },
+    {
+     "image": "glow_delay_6.png",
+     "x": 767,
+     "y": 463,
+     "w": 386,
+     "h": 24,
+     "param": "Delay On",
+     "frames": 2
+    },
+    {
+     "image": "glow_delay_7.png",
+     "x": 767,
+     "y": 487,
+     "w": 386,
+     "h": 127,
+     "param": "Delay On",
+     "frames": 2
+    },
+    {
+     "image": "glow_delay_8.png",
+     "x": 796,
+     "y": 614,
+     "w": 328,
+     "h": 14,
+     "param": "Delay On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "glow",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "MOD",
+   "background": "bg_mod.png",
+   "controls": [
+    {
+     "param": "Mod Model",
+     "widget": "knob"
+    },
+    {
+     "param": "Mod Div",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Rate",
+     "widget": "knob"
+    },
+    {
+     "param": "Depth",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Tweak",
+     "widget": "knob"
+    },
+    {
+     "param": "Mod Mix",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Mod On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Spread",
+     "widget": "knob"
+    },
+    "empty",
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_mod_0.png",
+     "x": 775,
+     "y": 0,
+     "w": 370,
+     "h": 35,
+     "param": "Mod On",
+     "frames": 2
+    },
+    {
+     "image": "glow_mod_1.png",
+     "x": 767,
+     "y": 35,
+     "w": 386,
+     "h": 127,
+     "param": "Mod On",
+     "frames": 2
+    },
+    {
+     "image": "glow_mod_2.png",
+     "x": 767,
+     "y": 162,
+     "w": 386,
+     "h": 24,
+     "param": "Mod On",
+     "frames": 2
+    },
+    {
+     "image": "glow_mod_3.png",
+     "x": 767,
+     "y": 186,
+     "w": 386,
+     "h": 127,
+     "param": "Mod On",
+     "frames": 2
+    },
+    {
+     "image": "glow_mod_4.png",
+     "x": 767,
+     "y": 313,
+     "w": 386,
+     "h": 23,
+     "param": "Mod On",
+     "frames": 2
+    },
+    {
+     "image": "glow_mod_5.png",
+     "x": 767,
+     "y": 336,
+     "w": 386,
+     "h": 127,
+     "param": "Mod On",
+     "frames": 2
+    },
+    {
+     "image": "glow_mod_6.png",
+     "x": 767,
+     "y": 463,
+     "w": 386,
+     "h": 24,
+     "param": "Mod On",
+     "frames": 2
+    },
+    {
+     "image": "glow_mod_7.png",
+     "x": 767,
+     "y": 487,
+     "w": 386,
+     "h": 127,
+     "param": "Mod On",
+     "frames": 2
+    },
+    {
+     "image": "glow_mod_8.png",
+     "x": 796,
+     "y": 614,
+     "w": 328,
+     "h": 14,
+     "param": "Mod On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "glow",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "AMP",
+   "background": "bg_amp.png",
+   "controls": [
+    {
+     "param": "Amp Model",
+     "widget": "knob"
+    },
+    {
+     "param": "Amp Gain",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Bass",
+     "widget": "knob"
+    },
+    {
+     "param": "Middle",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Treble",
+     "widget": "knob"
+    },
+    {
+     "param": "Presence",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Amp On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Amp Master",
+     "widget": "knob"
+    },
+    "empty",
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_amp_0.png",
+     "x": 640,
+     "y": 35,
+     "w": 630,
+     "h": 127,
+     "param": "Amp On",
+     "frames": 2
+    },
+    {
+     "image": "glow_amp_1.png",
+     "x": 640,
+     "y": 162,
+     "w": 630,
+     "h": 24,
+     "param": "Amp On",
+     "frames": 2
+    },
+    {
+     "image": "glow_amp_2.png",
+     "x": 640,
+     "y": 186,
+     "w": 630,
+     "h": 127,
+     "param": "Amp On",
+     "frames": 2
+    },
+    {
+     "image": "glow_amp_3.png",
+     "x": 640,
+     "y": 313,
+     "w": 630,
+     "h": 23,
+     "param": "Amp On",
+     "frames": 2
+    },
+    {
+     "image": "glow_amp_4.png",
+     "x": 640,
+     "y": 336,
+     "w": 630,
+     "h": 127,
+     "param": "Amp On",
+     "frames": 2
+    },
+    {
+     "image": "glow_amp_5.png",
+     "x": 649,
+     "y": 463,
+     "w": 621,
+     "h": 24,
+     "param": "Amp On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "glow",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "CAB",
+   "background": "bg_cab.png",
+   "controls": [
+    {
+     "param": "Cab Model",
+     "widget": "knob"
+    },
+    {
+     "param": "Mic Type",
+     "widget": "switch"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Mic Pos",
+     "widget": "knob"
+    },
+    {
+     "param": "Room",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Cab Low Cut",
+     "widget": "knob"
+    },
+    {
+     "param": "Cab High Cut",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Cab On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    "empty",
+    "empty",
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_cab_0.png",
+     "x": 727,
+     "y": 0,
+     "w": 466,
+     "h": 35,
+     "param": "Cab On",
+     "frames": 2
+    },
+    {
+     "image": "glow_cab_1.png",
+     "x": 692,
+     "y": 35,
+     "w": 536,
+     "h": 127,
+     "param": "Cab On",
+     "frames": 2
+    },
+    {
+     "image": "glow_cab_2.png",
+     "x": 692,
+     "y": 162,
+     "w": 536,
+     "h": 24,
+     "param": "Cab On",
+     "frames": 2
+    },
+    {
+     "image": "glow_cab_3.png",
+     "x": 692,
+     "y": 186,
+     "w": 536,
+     "h": 127,
+     "param": "Cab On",
+     "frames": 2
+    },
+    {
+     "image": "glow_cab_4.png",
+     "x": 692,
+     "y": 313,
+     "w": 536,
+     "h": 23,
+     "param": "Cab On",
+     "frames": 2
+    },
+    {
+     "image": "glow_cab_5.png",
+     "x": 692,
+     "y": 336,
+     "w": 536,
+     "h": 127,
+     "param": "Cab On",
+     "frames": 2
+    },
+    {
+     "image": "glow_cab_6.png",
+     "x": 692,
+     "y": 463,
+     "w": 536,
+     "h": 24,
+     "param": "Cab On",
+     "frames": 2
+    },
+    {
+     "image": "glow_cab_7.png",
+     "x": 692,
+     "y": 487,
+     "w": 536,
+     "h": 127,
+     "param": "Cab On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "glow",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "DYN",
+   "background": "bg_dyn.png",
+   "controls": [
+    {
+     "param": "Dyn Model",
+     "widget": "knob"
+    },
+    {
+     "param": "Dyn Position",
+     "widget": "switch"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Threshold",
+     "widget": "knob"
+    },
+    {
+     "param": "Ratio",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Attack",
+     "widget": "knob"
+    },
+    {
+     "param": "Release",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Dyn On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Gate",
+     "widget": "knob"
+    },
+    "empty",
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_dyn_0.png",
+     "x": 775,
+     "y": 0,
+     "w": 370,
+     "h": 35,
+     "param": "Dyn On",
+     "frames": 2
+    },
+    {
+     "image": "glow_dyn_1.png",
+     "x": 767,
+     "y": 35,
+     "w": 386,
+     "h": 127,
+     "param": "Dyn On",
+     "frames": 2
+    },
+    {
+     "image": "glow_dyn_2.png",
+     "x": 767,
+     "y": 162,
+     "w": 386,
+     "h": 24,
+     "param": "Dyn On",
+     "frames": 2
+    },
+    {
+     "image": "glow_dyn_3.png",
+     "x": 767,
+     "y": 186,
+     "w": 386,
+     "h": 127,
+     "param": "Dyn On",
+     "frames": 2
+    },
+    {
+     "image": "glow_dyn_4.png",
+     "x": 767,
+     "y": 313,
+     "w": 386,
+     "h": 23,
+     "param": "Dyn On",
+     "frames": 2
+    },
+    {
+     "image": "glow_dyn_5.png",
+     "x": 767,
+     "y": 336,
+     "w": 386,
+     "h": 127,
+     "param": "Dyn On",
+     "frames": 2
+    },
+    {
+     "image": "glow_dyn_6.png",
+     "x": 767,
+     "y": 463,
+     "w": 386,
+     "h": 24,
+     "param": "Dyn On",
+     "frames": 2
+    },
+    {
+     "image": "glow_dyn_7.png",
+     "x": 767,
+     "y": 487,
+     "w": 386,
+     "h": 127,
+     "param": "Dyn On",
+     "frames": 2
+    },
+    {
+     "image": "glow_dyn_8.png",
+     "x": 796,
+     "y": 614,
+     "w": 328,
+     "h": 14,
+     "param": "Dyn On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "glow",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "REVERB",
+   "background": "bg_reverb.png",
+   "controls": [
+    {
+     "param": "Rev Model",
+     "widget": "knob"
+    },
+    {
+     "param": "Decay",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Pre-Delay",
+     "widget": "knob"
+    },
+    {
+     "param": "Rev Tone",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Size",
+     "widget": "knob"
+    },
+    {
+     "param": "Rev Mod",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Reverb On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "Rev Mix",
+     "widget": "knob"
+    },
+    "empty",
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_reverb_0.png",
+     "x": 775,
+     "y": 0,
+     "w": 370,
+     "h": 35,
+     "param": "Reverb On",
+     "frames": 2
+    },
+    {
+     "image": "glow_reverb_1.png",
+     "x": 767,
+     "y": 35,
+     "w": 386,
+     "h": 127,
+     "param": "Reverb On",
+     "frames": 2
+    },
+    {
+     "image": "glow_reverb_2.png",
+     "x": 767,
+     "y": 162,
+     "w": 386,
+     "h": 24,
+     "param": "Reverb On",
+     "frames": 2
+    },
+    {
+     "image": "glow_reverb_3.png",
+     "x": 767,
+     "y": 186,
+     "w": 386,
+     "h": 127,
+     "param": "Reverb On",
+     "frames": 2
+    },
+    {
+     "image": "glow_reverb_4.png",
+     "x": 767,
+     "y": 313,
+     "w": 386,
+     "h": 23,
+     "param": "Reverb On",
+     "frames": 2
+    },
+    {
+     "image": "glow_reverb_5.png",
+     "x": 767,
+     "y": 336,
+     "w": 386,
+     "h": 127,
+     "param": "Reverb On",
+     "frames": 2
+    },
+    {
+     "image": "glow_reverb_6.png",
+     "x": 767,
+     "y": 463,
+     "w": 386,
+     "h": 24,
+     "param": "Reverb On",
+     "frames": 2
+    },
+    {
+     "image": "glow_reverb_7.png",
+     "x": 767,
+     "y": 487,
+     "w": 386,
+     "h": 127,
+     "param": "Reverb On",
+     "frames": 2
+    },
+    {
+     "image": "glow_reverb_8.png",
+     "x": 796,
+     "y": 614,
+     "w": 328,
+     "h": 14,
+     "param": "Reverb On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "glow",
+   "toggleStyle": "rocker"
+  },
+  {
+   "name": "MASTER",
+   "background": "bg_master.png",
+   "controls": [
+    {
+     "param": "Machine",
+     "widget": "knob"
+    },
+    {
+     "param": "M Drive",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "M Low Cut",
+     "widget": "knob"
+    },
+    {
+     "param": "M Low",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "M Mid",
+     "widget": "knob"
+    },
+    {
+     "param": "M High",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Master On",
+     "widget": "switch",
+     "toggleStyle": "stomp"
+    },
+    {
+     "param": "M High Cut",
+     "widget": "knob"
+    },
+    "empty",
+    "empty"
+   ],
+   "art": [
+    {
+     "image": "glow_master_0.png",
+     "x": 659,
+     "y": 0,
+     "w": 602,
+     "h": 35,
+     "param": "Master On",
+     "frames": 2
+    },
+    {
+     "image": "glow_master_1.png",
+     "x": 652,
+     "y": 35,
+     "w": 616,
+     "h": 127,
+     "param": "Master On",
+     "frames": 2
+    },
+    {
+     "image": "glow_master_2.png",
+     "x": 652,
+     "y": 162,
+     "w": 616,
+     "h": 24,
+     "param": "Master On",
+     "frames": 2
+    },
+    {
+     "image": "glow_master_3.png",
+     "x": 652,
+     "y": 186,
+     "w": 616,
+     "h": 127,
+     "param": "Master On",
+     "frames": 2
+    },
+    {
+     "image": "glow_master_4.png",
+     "x": 652,
+     "y": 313,
+     "w": 616,
+     "h": 23,
+     "param": "Master On",
+     "frames": 2
+    },
+    {
+     "image": "glow_master_5.png",
+     "x": 652,
+     "y": 336,
+     "w": 616,
+     "h": 127,
+     "param": "Master On",
+     "frames": 2
+    },
+    {
+     "image": "glow_master_6.png",
+     "x": 652,
+     "y": 463,
+     "w": 616,
+     "h": 24,
+     "param": "Master On",
+     "frames": 2
+    },
+    {
+     "image": "glow_master_7.png",
+     "x": 652,
+     "y": 487,
+     "w": 616,
+     "h": 127,
+     "param": "Master On",
+     "frames": 2
+    },
+    {
+     "image": "glow_master_8.png",
+     "x": 690,
+     "y": 614,
+     "w": 540,
+     "h": 14,
+     "param": "Master On",
+     "frames": 2
+    }
+   ],
+   "knobStyle": "glow",
+   "toggleStyle": "rocker"
+  }
+ ],
+ "knobStyles": {
+  "glow": {
+   "image": "knob_glow.png",
+   "frames": 64,
+   "size": 90,
+   "imageBi": "knob_glow_bi.png"
+  }
+ },
+ "toggleStyles": {
+  "stomp": {
+   "on": "stomp_on.png",
+   "off": "stomp_off.png",
+   "width": 84,
+   "height": 84
+  },
+  "rocker": {
+   "on": "rocker_on.png",
+   "off": "rocker_off.png",
+   "width": 56,
+   "height": 80
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "ERAs 2010s",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Ep6X",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "ERAs 2010s",
+  "knobs": [
+    {
+      "parameter": 27,
+      "label": "Drive"
+    },
+    {
+      "parameter": 1,
+      "label": "Mix"
+    },
+    {
+      "parameter": 0,
+      "label": "Volume"
+    }
+  ],
+  "shiftKnobs": [],
+  "file32": "VST/eras-2010s-arm32.so",
+  "file64": "VST/eras-2010s-arm64.so",
+  "description": "ERAs 2010s: a ten-section multi-effect modelled on the sound of the 2010s: input preamp and mic, pitch, distortion (with NAM loader), delay, modulation, amp (built-in models or NAM), cab (built-in or IR), dynamics, reverb (algorithms or IR) and a master tape/console stage with EQ. 48 presets for guitar, bass, drums, vocals, mix bus and mastering. Includes a Dream Jangle preset folder.",
+  "author": "ECHOSCAPE",
+  "url": "https://www.thumpermusic.us/",
+  "license": "MIT"
+}
